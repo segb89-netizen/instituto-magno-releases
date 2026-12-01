@@ -1,5 +1,5 @@
 {
   "libreria": {"version": "1.8", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/libreria-1.8/Libreria_update_1.8.zip", "notas": "Arreglo definitivo al exportar Excel + ventana maximizada"},
   "uniformes": {"version": "1.6", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/uniformes-1.6/Uniformes_update_1.6.zip", "notas": "Reportes a matriz vuelven a abrir el cuadro de impresion"},
-  "horarios": {"version": "0.4", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/horarios-0.4/Horarios_update_0.4.zip", "notas": "Vista previa del PDF, el programa solo se abre una vez y errores corregidos"}
+  "horarios": {"version": "0.5", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/horarios-0.5/Horarios_update_0.5.zip", "notas": "Aceptar choques en Revisar y fijar todas las clases desde el horario de un grupo o maestro"}
 }
