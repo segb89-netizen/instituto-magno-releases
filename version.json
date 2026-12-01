@@ -1,4 +1,5 @@
 {
-  "libreria":  {"version": "1.8", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/libreria-1.8/Libreria_update_1.8.zip", "notas": "Arreglo definitivo al exportar Excel + ventana maximizada"},
-  "uniformes": {"version": "1.6", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/uniformes-1.6/Uniformes_update_1.6.zip", "notas": "Reportes a matriz vuelven a abrir el cuadro de impresion"}
+  "libreria": {"version": "1.8", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/libreria-1.8/Libreria_update_1.8.zip", "notas": "Arreglo definitivo al exportar Excel + ventana maximizada"},
+  "uniformes": {"version": "1.6", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/uniformes-1.6/Uniformes_update_1.6.zip", "notas": "Reportes a matriz vuelven a abrir el cuadro de impresion"},
+  "horarios": {"version": "0.2", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/horarios-0.2/Horarios_update_0.2.zip", "notas": "Archivos .hrx como aSc (abrir, guardar, guardar como, recientes) y sin huecos en secundaria y prepa"}
 }
