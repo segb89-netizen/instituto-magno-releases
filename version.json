@@ -1,4 +1,4 @@
 {
-  "libreria":  {"version": "1.8", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/libreria-1.8/Libreria_update_1.8.zip", "notas": "Arreglo definitivo al exportar Excel + ventana maximizada"},
-  "uniformes": {"version": "1.7", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/uniformes-1.7/Uniformes_update_1.7.zip", "notas": "Nueva seccion Cierre de Mes (existencia inicio/final reconstruida, detalle por dia, Excel y PDF)"}
+  "libreria":  {"version": "1.9", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/libreria-1.9/Libreria_update_1.9.zip", "sha256": "bb60231772fc9a9d6a6fb59c2f0010de3b16095b7e933bef4ae7e6edcdbd346a", "notas": "Los cortes pasados ya no cambian (precio y nivel guardados en cada venta), inventario corregido y mejoras de seguridad"},
+  "uniformes": {"version": "1.8", "url": "https://github.com/segb89-netizen/instituto-magno-releases/releases/download/uniformes-1.8/Uniformes_update_1.8.zip", "sha256": "0b25a7d8dd2222fdc8011d6b598b8ac7c45f8f2a5f25f67f3201847d4c2c6582", "notas": "Cierre de Mes corregido (surtidos registrados) y mejoras de seguridad"}
 }
